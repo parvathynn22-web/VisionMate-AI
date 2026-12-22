@@ -1,0 +1,13 @@
+VISIONMATE AI — YOLO-ONLY COMPLETE PROJECT
+
+This build removes Gemini/LLM completely. See README.md for setup and commands.
+
+1. Extract the ZIP.
+2. Ensure yolo11n.pt remains beside streamlit_app.py (it is included).
+3. Create/activate a Python 3.11 virtual environment.
+4. Run: pip install -r requirements.txt
+5. Run: streamlit run streamlit_app.py
+
+Do not copy any .env or API key into this project. No API key is required.
+Google Speech Recognition is still used for speech-to-text and requires internet.
+Camera, microphone, SAPI5 playback and PyAudio must be tested on the Windows laptop.
